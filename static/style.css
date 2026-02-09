@@ -1,0 +1,74 @@
+body{
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Inputs & Buttons */
+input, button{
+    padding: 12px 15px;
+    margin: 8px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Input look */
+input{
+    background: #ffffff;
+    color: #333;
+}
+
+/* Button styling */
+button{
+    background: linear-gradient(to right, #ff512f, #f09819);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover{
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+/* Table styling */
+table{
+    margin: auto;
+    margin-top: 20px;
+    background: white;
+    color: black;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Table cells */
+th{
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    color: white;
+    padding: 12px;
+}
+
+td{
+    padding: 10px;
+}
+
+/* Links */
+a{
+    color: #ffeb3b;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover{
+    color: #ffffff;
+    text-decoration: underline;
+}

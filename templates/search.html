@@ -1,0 +1,31 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h2>Search Book</h2>
+
+<form method="post">
+    <input name="key" placeholder="Enter Book ID / Title / Author">
+    <button>Search</button>
+</form>
+
+<br>
+
+<table border="1">
+<tr>
+    <th>Book ID</th>
+    <th>Title</th>
+    <th>Author</th>
+    <th>Status</th>
+</tr>
+
+{% for b in books %}
+<tr>
+   <td>{{b['BookID']}}</td>
+<td>{{b['Title']}}</td>
+<td>{{b['Author']}}</td>
+<td>{{b['Status']}}</td>
+</tr>
+{% endfor %}
+</table>
+
+<br>
+<a href="/dashboard">⬅ Back</a>
